@@ -1,7 +1,5 @@
 ### Sunny Vempati
 
-> **I build autonomous systems that survive contact with reality.**
-
 Software architect. 15 years writing software end-to-end. These days mostly operating autonomous agents and architecting financial primitives. I trade the things I build.
 
 #### What I'm doing now
